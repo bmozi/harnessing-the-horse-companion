@@ -39,6 +39,23 @@ Student and self-study material moved from Chapter 11 so the book's main reading
 2. Every pattern in this chapter adds infrastructure a team must build and operate before its agents produce their first integration — the 15–25% discipline overhead made concrete. For a two-person team shipping a single-vendor integration, which of the five patterns would you defer, and what evidence would tell you the deferral had become a mistake?
 3. The chapter states that the patterns are decades old and only their application to agentic constraints is new. Does the ACL-amnesia argument describe a genuinely new engineering problem, or a familiar one (onboarding, turnover, contractor churn) at higher frequency? What follows from each answer?
 
+## Ask Your AI Coach
+
+**Where did the apartment number go?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+Our carrier gives us 24 characters for the whole address line. We join the street and apartment with one space. When the line runs long, our code drops the apartment. Write three tests. Make one line fit exactly. Make the other two too long, with different apartments at the same street address. Count the spaces. Show the label each family gets today, what you’d change and what we should keep on file.
+
+<details>
+<summary>Check the result</summary>
+
+Count the spaces with me. Put the two long labels on the counter side by side. Which door gets which package? Look back at both saved addresses too.
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** One vendor sends a customer ID as `fieldstone_customer_id`. Older records use `fieldstoneos_customer_id`. Should the billing team have to check both spellings?

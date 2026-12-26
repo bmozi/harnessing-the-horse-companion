@@ -38,6 +38,23 @@ Student and self-study material moved from Chapter 13 so the book's main reading
 2. Dry-run-default doubles the invocations, latency, and token cost of every write. Human confirmation dialogs teach us that mandatory confirmation degrades into reflexive clicking. What stops an agent from developing the equivalent — always sending `confirm: true` immediately — and does that failure mode argue for relaxing the pattern or hardening it?
 3. Ruthless consistency is cheap on a greenfield API and expensive on an existing estate with three naming conventions and two error formats. When agents become consumers of your current APIs, do you retrofit the estate, wrap it in an agent-facing BFF, or accept the per-session error rate? What does each choice cost, and who pays it?
 
+## Ask Your AI Coach
+
+**Did my move go through?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+Our assistant can look up an address change or submit a new one. A customer asks, “Did my move go through?” Give me the smallest set of tools for answering that question and for making a new move. Show what each tool is called, who can use it and an example. Let the customer see a proposed change before it takes effect. Show me one request the server must refuse. Design only.
+
+<details>
+<summary>Check the result</summary>
+
+Read the question aloud. Where did the customer ask us to move them again? Take write permission away. Can the assistant still answer the question?
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** An assistant previews an appointment. Before the caller confirms, they lose permission to book for that customer. Should the tool honor the preview?

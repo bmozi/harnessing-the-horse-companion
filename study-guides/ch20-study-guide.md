@@ -37,6 +37,23 @@ Student and self-study material moved from Chapter 20 so the book's main reading
 2. If teams compress to two or three engineer-architects whose scarce skills are specification, review, and architectural judgment, where does the next generation acquire those skills — historically learned through the implementation work agents now do? Sketch what a deliberate junior pipeline would look like.
 3. Bet Two implies small organizations increasingly build rather than buy domain-specific software. Consider year five: who stewards those systems against dark code when the builder leaves? Argue whether the recomposition expands the discipline problem or concentrates it.
 
+## Ask Your AI Coach
+
+**Which of the thirty changes tested that?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+Our last agent let two late replies overwrite newer work. Its replacement passed 30 routine changes. None had a late reply. Draft my decision on expanding write access. Make the best case for expansion and design a repeatable trial that could change my mind. Keep the comparison fair. Who can call it off and what result would take access away?
+
+<details>
+<summary>Check the result</summary>
+
+In a rehearsal, send the older reply last. Change the example so the agent can’t lean on yesterday’s test. Whose work is on the screen when both replies land? Who could stop the trial?
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** You expect each new project rule to save the next engineer some work. For three months, similar changes take the same review time and the same mistakes keep coming back. Would you keep adding rules?

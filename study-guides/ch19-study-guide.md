@@ -38,6 +38,23 @@ Student and self-study material moved from Chapter 19 so the book's main reading
 2. The crawl stage claims roughly 60–70% of the safety benefit for roughly 20% of the overhead — an author's estimate, as the chapter discloses. Design the measurement that would test that claim in your organization, and discuss what you should do at crawl if the ratio turns out to be much worse.
 3. DORA 2024 finds that priorities shifting faster than teams can absorb produce productivity declines and burnout; leadership answers that markets move faster than absorption. Where does responsiveness end and churn begin, and who in the organization should hold that line?
 
+## Ask Your AI Coach
+
+**What will the new engineer learn today?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+A customer tried an address change twice after a timeout. My junior engineer missed the second write. I have two hours to coach them with a fake service. What should I ask them to predict before they start? Give them an opening instruction for the coding agent that asks for a failing test first. What should they investigate and show me? Divide up our two hours. If I lose one, what goes? Which decision stays with me? Give us a different problem for next week.
+
+<details>
+<summary>Check the result</summary>
+
+My calendar just lost an hour. I’d give up part of the feature before I gave up hearing the engineer predict what a second request will do. What did the assistant cut?
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** Meridian’s checks all pass, but reviewers keep saying, “That isn’t what we meant.” What would you try on the very next change?

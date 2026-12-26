@@ -38,6 +38,23 @@ Student and self-study material moved from Chapter 16 so the book's main reading
 2. The express-arc evidence is a 500% increase in landed pull requests across three consecutive dogfood runs, labeled suggestive rather than statistical. Design the experiment that would make the single-agent-vs-multi-agent claim respectable, and then argue whether running it is worth the cost given how fast the underlying models and orchestration frameworks are changing.
 3. Lesson 6 says governance must precede the first session, but governance costs are paid up front and its benefits arrive as incidents that never happen. How do you make the day-one case to a team that has never watched three sessions invent three error-handling conventions in a week?
 
+## Ask Your AI Coach
+
+**Would you release on half an answer?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+Our review agent wrote “Approve” but sent a Block tag. The release job looks only at the tag. It ships on Approve and stops on Block. Give me a table with Approve, Block and Missing for both the written answer and the tag. Show all nine pairs. Two approvals ship. Two blocks stop. Hold the rest for a person. What happens to my example under each rule? Give me one test that catches the old job shipping a bad change.
+
+<details>
+<summary>Check the result</summary>
+
+Turn the two answers around. Now the agent wrote Block and the tag says Approve. I’d try that pair first. While a person sorts it out, can anything ship? Put your finger on the one pair you’d let through.
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** The auditor writes “Approved,” but the field your automation reads says “Block.” The developer agent finds nothing to fix. What should happen next?

@@ -37,6 +37,23 @@ Student and self-study material moved from Chapter 12 so the book's main reading
 2. Wardley-map logic says buy commodities even when agents make building cheap. Is there any commodity — authentication, email delivery, payments — where the calculus genuinely flips as build cost approaches zero, or does the provider's accumulated operational hardening always dominate? Argue a specific component both ways.
 3. Event sourcing purchases audit trails and temporal validation at the price of versioning discipline sustained for years. Under what organizational conditions — turnover, tooling maturity, team size — is that trade a bad one even for a multi-year migration?
 
+## Ask Your AI Coach
+
+**When did the old route stop being enough?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+At noon we send address changes to the new service. We still look them up in the old one. At 12:03 I ask to change 4B to 6A. At 12:05 we switch back. The old system shows 4B. Help me lead the recovery. What do we know about each copy? What could still finish after 12:05? When would switching back alone leave us in trouble? Tell me what to check before we let the next person change an address.
+
+<details>
+<summary>Check the result</summary>
+
+At 12:06 put one more move, to 8C, in the old system. If the plan copies 6A over it, which decision did you just undo? Find the history that would have kept that from happening.
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** You’re renaming `user_email` to `email_address`. Both versions of the app are running. The new one reads the new column. Can you drop the old column tonight?

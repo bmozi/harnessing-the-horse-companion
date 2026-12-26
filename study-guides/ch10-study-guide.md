@@ -37,6 +37,23 @@ Student and self-study material moved from Chapter 10 so the book's main reading
 2. Standard 12 declares every standard in this book a hypothesis. Choose the standard whose supporting evidence you find weakest and design the measurement — metric, baseline, duration, decision rule — that would validate or refute it for a team you know.
 3. The honest journal is private by default because honesty requires safety, yet Standard 12's retrospectives need exactly that data. Where should the line sit between personal calibration data and organizational metrics, and who should get to move it?
 
+## Ask Your AI Coach
+
+**What should the next agent remember?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+Twice the portal said Saved when the queue took our request. Another service writes immediately. Give me four lines for the portal’s project notes and a test that protects the same promise. Which words belong only in the portal? What promise should both services keep? When could we retire the portal note?
+
+<details>
+<summary>Check the result</summary>
+
+Hold back the storage confirmation. Could the portal say Saved before you let it through? Try the direct writer next. If the agent made it build a queue, which part of your instruction traveled too far?
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** Ten sessions went smoothly. The project instructions still describe the system accurately. Would you add a new rule just to show you reviewed them?

@@ -40,6 +40,23 @@ Student and self-study material moved from Chapter 4 so the book's main reading 
 2. Anthropic and OpenAI independently converged on the context file as an artifact. How strong is vendor convergence as evidence that a practice works? What alternative explanations exist, and what observation would distinguish between them?
 3. "Never merge your own generation" assumes a second reviewer exists. How should a solo practitioner or a two-person team preserve the rule's function — breaking confirmation bias, automation bias, and the IKEA effect — without a spare colleague?
 
+## Ask Your AI Coach
+
+**What happens when the agent steps outside the folder?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+The agent can write anywhere. My notes say “Edit only portal/.” Our build runs tests and checks nothing else. Write the project instruction and the merge rule that enforces it. Show me a file list that passes and a mixed one that fails. Give the agent a useful rejection message. Who protects the rule itself?
+
+<details>
+<summary>Check the result</summary>
+
+Slip the rule file into the same patch as the portal fix. Whose version of the rule judges the change? Could the author of the patch wave it through?
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** Your project instructions say domain code must never import an adapter. A change does exactly that. It compiles and all the tests pass. Would you let it merge?

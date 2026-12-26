@@ -36,6 +36,23 @@ Student and self-study material moved from Chapter 15 so the book's main reading
 2. Section 15.9 stacks explicitly labeled assumptions into dollar ranges. Argue both sides: labeled speculation gives decision-makers a model they can interrogate and check against launch data, versus any dollar figure — however bracketed — anchoring readers to numbers the evidence cannot support. Which failure is worse in an engineering case study?
 3. Does Section 15.4's disclosure of the coverage gap strengthen or weaken your confidence in the rest of the chapter? Would you trust the CAS-guarded checkout design more if the platform had systematic tests — and what does your answer imply about how case-study evidence should be weighed?
 
+## Ask Your AI Coach
+
+**Would you charge this shopper again?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+Checkout timed out. The bank shows a pending transaction. We have no order. Give me two ways we could get here. For each, draft what support should say and the evidence to get before another charge. Give my coding agent a test with a pretend processor. Make both stories look the same to the shopper. No live calls or retries.
+
+<details>
+<summary>Check the result</summary>
+
+I’d put my phone on the counter with the pending charge showing. Could I be looking at that very screen in both stories? Find the record that settles this particular attempt.
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** The payment provider confirmed a charge. You saved the payment ID. The provider rejected the subscription before creating it. Once you correct the rejection, where should the next attempt begin?

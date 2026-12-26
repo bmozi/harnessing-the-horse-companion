@@ -37,6 +37,23 @@ Student and self-study material moved from Chapter 9 so the book's main reading 
 2. The debt register asks engineers to capture debt as it is created, but the chapter also argues most AI-generated debt is Inadvertent — nobody knows it happened. Is the register solving the wrong quadrant? What mixture of conscious capture and empirical hotspot detection would you fund, and what does each cost?
 3. Teams historically abandon ADR practices within months. Does the tiered ADR system fix the incentive problem or merely relabel it? What would make the practice survive contact with a two-hundred-PR month?
 
+## Ask Your AI Coach
+
+**Who gets to read that table?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+Our portal sends each address change to the address service with a request number. The reply is late. My coding agent wants to read the database. Only the address service may do that. Help me explain the decision to the next engineer. How could we check that number through the service? What would the extra call cost us? What could our build catch automatically? Give me a rule for the agent and a reason to revisit it.
+
+<details>
+<summary>Check the result</summary>
+
+Hide the database read in a shared helper. Does the check still catch the portal reaching through it? Follow the call all the way to the table.
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** Payment code can use the public user interface. Three recent changes reached straight into the user module’s private files. What would you have your agent prevent?

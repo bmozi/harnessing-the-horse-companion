@@ -40,6 +40,23 @@ Student and self-study material moved from Chapter 2 so the book's main reading 
 2. Developer trust in AI output fell from roughly 42% to 29% while use became nearly universal. Is it professionally defensible to rely daily on a tool you distrust — or is the distrust itself the discipline working as intended?
 3. Both Merlin's architectural history and the SWE-bench dissection point toward a single-agent default, yet multi-agent architectures dominate conference talks and vendor marketing. What pressures push teams toward orchestration complexity, and who bears the cost when it underperforms?
 
+## Ask Your AI Coach
+
+**How far can I get with a screenshot?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+I changed my apartment number from 4B to 6A and clicked Save. I took a screenshot when the screen said “Saved.” When I opened the page again, it said 4B. I have the code on my laptop and access to customer accounts. What does that picture prove? What would you try on my laptop with a made-up account? What would you need to learn before suggesting a fix? Tell me what you’d show me at each step and where you’d ask my permission to go further. Just give me the plan.
+
+<details>
+<summary>Check the result</summary>
+
+I’d cover up “Saved” and ask, “Where’s my 6A?” Maybe it’s still waiting in line. Maybe it’s already there and the screen is showing me yesterday’s address. What could we check on my laptop to tell those two stories apart? If the coach wants to open a customer’s account, I’d ask why.
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** Your agent needs to fix search. It has today’s search rules, an old contract that contradicts them and a long email thread. One email contains a verified rule against logging personal data. What goes into the next session?

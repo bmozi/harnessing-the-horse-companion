@@ -37,6 +37,23 @@ Student and self-study material moved from Chapter 8 so the book's main reading 
 2. The chapter prescribes tighter monitoring for agent-generated code "until the review process earns confidence," which requires tracking agent and human code as separate classes. What are the costs of a two-class system, and what evidence should retire the distinction?
 3. Rollback is the default response when it is tested, reversible, and keyed to a trusted signal. Apply the exception-and-proof test to counterexamples where rollback can lose data or re-trigger an external side effect: what containment, roll-forward, or reconciliation plan would be safer, and what evidence justifies departing from the default?
 
+## Ask Your AI Coach
+
+**What came through after we rolled back?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+A customer clicked Save on an address change and the page timed out. We can put yesterday’s form back. A change we’ve already accepted can still finish. On paper, walk me through one that finishes after the old form comes back. Who stops new requests? Who tracks the ones we took in? Who checks the address before we reopen? At each step, tell me what that person needs to see before we go on.
+
+<details>
+<summary>Check the result</summary>
+
+Draw a line where the old form came back. Put the last write just to the right of that line. Who’s still watching for it?
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** A release sends customers notifications through an outside service. Errors climb. Your agent says, “I can put yesterday’s code back.” Will that undo the release?

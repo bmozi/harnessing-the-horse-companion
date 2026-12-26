@@ -38,6 +38,23 @@ Student and self-study material moved from Chapter 5 so the book's main reading 
 2. The review-hour constraint rests on a 2006 study of humans reviewing human-written code. Does that evidence transfer to reviewing agent-generated code, which fails in different ways? What experiment would test whether the 400-line threshold is right for agentic review?
 3. A startup lead argues that writing a spec and MUST-NOT list for every task will destroy their velocity, and that regeneration is cheap enough to skip planning. Defend or attack that position using this chapter's account of what vague specifications cost at agentic speeds.
 
+## Ask Your AI Coach
+
+**When can we tell the customer it’s saved?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+Write an assignment I can give my coding agent. Customers should know when an address is saved. The queue acknowledges receipt. Storage confirms the change. Replies can get lost. Match each observation to screen wording and a test. Mark wording the product owner must choose. If the form can see only the receipt, tell me where to stop. Limit the work to the form. Leave retries and storage alone. Draft only.
+
+<details>
+<summary>Check the result</summary>
+
+Suppose the write succeeded just before the reply got lost. I’d cross out “Failed.” What could you tell me honestly if I were still looking at that form?
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** One line changes how a shared helper formats a value. Three services use it. You can undo the edit in seconds. Which review track would you choose?

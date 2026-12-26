@@ -35,6 +35,23 @@ Student and self-study material moved from Chapter 14 so the book's main reading
 1. HUB_PRINCIPLES.md allows no exceptions "by precedent, by urgency, or by 'it's only read-only'" — exceptions require an approved ADR. Suppose a Hub defect surfaces during a deadline cutover window and a one-day direct-to-HubSpot bypass would protect the cutover. Does a governed exception process rescue the principle or hollow it out? What should the ADR for that exception have to contain?
 2. The chapter's evidence is one practitioner, private repositories, self-reported metrics — stated openly in the Status and Evidence box. What would meaningful external replication of this case look like in practice, and which of the seven Lessons would survive intact even if every at-cutover projection failed?
 
+## Ask Your AI Coach
+
+**Can we finish Friday’s work without merging?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+An AI summary says, “Both records belong to the same customer.” Sales wants them merged by Friday. The two records share an email address and have different billing IDs. Support says families sometimes share an inbox. Write a note for the records owner. What can we prove? What would you check next? Who could get hurt if we’re wrong? Tell Sales what we can finish by Friday. Keep both records intact.
+
+<details>
+<summary>Check the result</summary>
+
+I’d put two different family members on those records. Could we still be getting mail in the same inbox? Underline the evidence the agent used before it put us together.
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** A team resolved 43 design findings before launch. During the review period the Hub handled no live customer traffic. Can you tell a customer the Hub eliminated the production credential problem?

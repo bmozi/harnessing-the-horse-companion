@@ -37,6 +37,23 @@ Student and self-study material moved from Chapter 3 so the book's main reading 
 2. Dark code, by definition, leaves no artifact at the moment of its creation. If it cannot be inventoried, can it be governed at all? What proxies — churn, review latency versus PR size, provenance metadata — would you accept as evidence of its presence, and where would those proxies mislead you?
 3. Section 3.6 tells the skeptical senior engineer: "If the numbers do not support the discipline in our environment, the numbers win." Is that offer honest? What organizational conditions would have to hold for a team to actually let its own measurements overrule a practice its leadership has already invested in?
 
+## Ask Your AI Coach
+
+**How much review time did I buy?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+A fix takes me 90 minutes by hand. With my agent I spend 10 giving directions, 30 reviewing and 20 checking the fix. Add 25 minutes to redo each rejected draft. Keep review time separate. We run the same checks either way. Show me the totals for zero, one, two and three rejections. After one rejection, how much time can I spend on review in all and still save time? How would you time the next fix fairly?
+
+<details>
+<summary>Check the result</summary>
+
+I get 85 minutes after one rejection. Put another five into review. I’ve used the entire 90. If your answer calls 35 minutes of review a saving, send it back.
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** One team spends eight hours per feature. Another starts at five hours and reaches thirteen by month three. Can you tell when the first team earned back its extra effort?

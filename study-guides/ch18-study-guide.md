@@ -38,6 +38,23 @@ Student and self-study material moved from Chapter 18 so the book's main reading
 2. Is the discipline-differentiator explanation of the METR gap the most parsimonious reading? Argue both sides using METR's own candidate explanations — repository familiarity, high implicit quality standards, tool friction — and state what evidence would settle the question.
 3. The honest journal claims felt speedup converges toward measured speedup over quarters — as measured by the same engineer keeping the journal. Can self-measurement correct the bias it exists to detect, or does the calibration kit need an external check?
 
+## Ask Your AI Coach
+
+**How did we get to 90 percent?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+Our pilot accepted 18 changes and rejected two. Five attempts ended before review. Three accepted changes reopened and remain unresolved. The dashboard says 90% success. Rebuild it for my staff meeting. Show the calculation we used and two rates covering all attempts, at acceptance and today. Add five more attempts. Pick outcomes that make the headline rise while today’s rate falls. Show both numbers.
+
+<details>
+<summary>Check the result</summary>
+
+Make 25 marks on paper. Circle the 18. Erase three circles and keep all the marks. Can you find 90%, 72% and 60%? Who disappeared from that first calculation?
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** One team deploys 20 times a week and 5% of deployments fail. Another deploys 50 times and 20% fail. Which team delivered more value?

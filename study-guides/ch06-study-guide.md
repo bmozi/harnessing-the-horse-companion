@@ -36,6 +36,23 @@ Student and self-study material moved from Chapter 6 so the book's main reading 
 2. Hyrum's Law implies that every observable behavior of a generated API will eventually be depended on. Contract tests, consumer-driven tests, and dependency audits all cost maintenance effort. Where would you draw the line between behaviors worth enforcing as contract and drift worth accepting — and does agent-scale generation move that line?
 3. Postel's Robustness Principle says be liberal in what you accept; Allman's reconsideration says validate aggressively. Which stance should govern agent-generated services, and does the answer change when the caller is another agent's generated code rather than a human-written client?
 
+## Ask Your AI Coach
+
+**What does an apartment number left out mean?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+My apartment is 4B. When I fix just the street, the old app leaves the apartment off the request. That means “keep 4B” to the app. The service erases it. Write three tests. Leave the apartment out, send an explicit null, then send 6A. Start each test at 4B. Show what goes over the wire, what we know about today’s result and what you’d like stored. What must the two teams agree on? Who changes first?
+
+<details>
+<summary>Check the result</summary>
+
+Send a street correction from the old app before, during and after the switch. Circle the first step where I get to keep 4B. What happens to my neighbor if she fixes her street one minute earlier?
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** The search contract promises twenty users at most per page, sorted by user ID. The next page starts after the last ID returned. Your agent wants to sort by name instead. Would you approve it?

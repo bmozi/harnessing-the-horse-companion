@@ -38,6 +38,23 @@ Student and self-study material moved from Chapter 1 so the book's main reading 
 2. The chapter answers METR's 19%-slower finding by declining the rebuttal that the study's developers simply lacked discipline, calling that argument unfalsifiable. Was declining the right move? What experiment or measurement could actually settle whether the book's discipline changes the METR result?
 3. Section 1.7 claims the engineer who "clings to code-as-identity enters a losing competition with a tool that types faster." Where does this argument overreach, if anywhere? What parts of code authorship carry judgment that the receipt-versus-product framing undervalues?
 
+## Ask Your AI Coach
+
+**What would you send back to Luis?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+I’m reviewing a change Luis made with a coding agent. I asked him to move renewal reminders to a new service. Two tests show the old and new services picked the same dates. I also see a change to the rule that decides who may renew. Draft my reply to Luis. What do those tests prove? What could still go wrong? Tell his agent how to limit the change to reminders. What should he show me before I approve?
+
+<details>
+<summary>Check the result</summary>
+
+I can circle the right day on my calendar and still forget to send you a reminder. Now I’ll try to renew your account. I have no business doing that. Try the owner too. A patch that turns everybody away could pass my first check.
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** Your team’s AI agents produced 800 lines this week and 400 last week. Your manager asks, “Can I tell the team we doubled productivity?” What would you say?

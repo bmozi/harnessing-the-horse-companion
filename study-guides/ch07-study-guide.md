@@ -40,6 +40,23 @@ Student and self-study material moved from Chapter 7 so the book's main reading 
 2. Level 4 of the escalation protocol declares some findings un-overridable at any authority. Should any gate be beyond the reach of a business emergency? Construct the strongest case for and against an absolute gate, and identify what a team gives up in each direction.
 3. The chapter claims the four standards make review *faster* — 15–30 structured minutes replacing four to six hours of unstructured reading — but the evidence is one practitioner's portfolio. What would falsify the claim, and how would you design a pilot in your own organization to test it?
 
+## Ask Your AI Coach
+
+**Which department went missing?**
+
+Try this in a fresh chat with tools off. Use the fictional details below.
+
+**Give your agent this assignment**
+
+Every department that supplied a ticket belongs on the report, even with zero open tickets. The patch and its tests both discard closed tickets first. Write an independent test assignment for my coding agent. Show the smallest failure, the row we owe and what we get. Catch a second patch that lists every department. Leave production code alone.
+
+<details>
+<summary>Check the result</summary>
+
+Shipping sent one closed ticket. I want a row for Shipping and a zero. Take that ticket away and I want the row gone. Which test catches the agent that helpfully prints every department?
+
+</details>
+
 ## Exercises
 
 **Paper exercise — no project required.** Two copies of the same payment event arrive together. Both check the ledger, find no entry, post the payment and mark the event processed. Where would you stop the second payment?
