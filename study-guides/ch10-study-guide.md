@@ -39,6 +39,17 @@ Student and self-study material moved from Chapter 10 so the book's main reading
 
 ## Exercises
 
+**Paper exercise — no project required.** Ten sessions went smoothly. The project instructions still describe the system accurately. Would you add a new rule just to show you reviewed them?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d leave them alone. Now suppose the instructions say the connection pool allows forty connections and you verify that production allows twenty. I’d correct the number, say which environment it applies to and point to the setting that proves it.
+
+</details>
+
+**On your project.** Check one limit in your agent’s instructions against the setting that controls it.
+
 **Exercise 10.1 (Core) — Repair an overgrown context file.** *(~90 min)* Artifact brief: a 700-line AGENTS.md, three years old, containing (among other things) a convention that was reversed by ADR-014 but never removed, two near-duplicate retry-policy entries with different class names, a warning about a race condition in a module deleted last year, aspirational architecture never built, and current, essential entries about idempotency, connection limits, and module boundaries mixed throughout. Using the lifecycle discipline of §10.1, produce the pruning plan: what is deleted (and why deletion is safe), what is merged, what survives, and how the remainder decomposes into a root file plus module files.
 *Deliverable:* The pruning decision log and the proposed root-file outline with its module-file boundaries.
 *Assessment:* Judged against §10.1's three pruning questions and the companion repository's `spec-templates/agents-md-template.md`: every deletion cites which question it fails; the contradiction is resolved by removal rather than appended correction; the decomposition boundary follows bounded contexts, not directory structure.

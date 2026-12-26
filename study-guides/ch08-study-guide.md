@@ -39,6 +39,17 @@ Student and self-study material moved from Chapter 8 so the book's main reading 
 
 ## Exercises
 
+**Paper exercise — no project required.** A release sends customers notifications through an outside service. Errors climb. Your agent says, “I can put yesterday’s code back.” Will that undo the release?
+
+<details>
+<summary>Check your reasoning</summary>
+
+It can put the old code back if that version still works with today’s data. It can’t pull a message out of a customer’s inbox. I’d check which messages went out and which are still queued before restarting the sender.
+
+</details>
+
+**On your project.** Read one rollback plan. Circle an action that would survive a rollback and name the record you’d check.
+
 **Exercise 8.1 (Core) — Classify five changes by rollback category and plan the hardest.** *(~90 min)* Classify each change: (a) a refactor of pure application code with no schema, configuration, or external-state changes; (b) a migration adding a NOT NULL column with a backfill; (c) a change to how currency amounts are serialized in stored order records; (d) dropping a deprecated column and deleting its archived rows; (e) a feature that sends SMS notifications to customers at signup. Then write the complete rollback plan for the hardest change that still admits one, and state explicitly what makes the remaining changes harder or impossible to reverse.
 *Deliverable:* A five-row classification table with one-sentence justifications, plus the full rollback plan (procedure, test evidence required, owner) for your chosen change.
 *Assessment:* Judged against §8.2's rollback classification and protocol and the companion repository's `checklists/rollback-readiness.md`. Full credit requires: (c) identified as data-dependent with correction scripts and validation queries in the plan; (d) and (e) identified as non-reversible with the consequences acknowledged rather than a revert asserted.

@@ -37,6 +37,17 @@ Student and self-study material moved from Chapter 14 so the book's main reading
 
 ## Exercises
 
+**Paper exercise — no project required.** A team resolved 43 design findings before launch. During the review period the Hub handled no live customer traffic. Can you tell a customer the Hub eliminated the production credential problem?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d say what the team found and fixed in design. I’d ask for evidence from the deployed path before making a claim about production. Even a successful sandbox test tells me only what happened under those test conditions.
+
+</details>
+
+**On your project.** Take one sentence from an AI-generated report. Open its source and rewrite the sentence as narrowly as the evidence warrants.
+
 **Exercise 14.1 (Core) — Defend or attack Decision Point 14.2.** Take a position on the author's choice of sequential migration at Decision Point 14.2, for or against, using only information available at the time of the decision — you may not use hindsight the author lacked (no appeals to how the phases actually went). If you attack, propose the alternative sequencing or parallelization you would have run and its risk controls. *(~2 h)*
 *Deliverable:* A one-page position memo, including the specific facts you would have demanded before deciding (quota mechanics, per-source volume estimates, rollback rehearsal results) and how each would have moved your decision.
 *Assessment:* Rubric: ex-ante information only; engages the rate-quota and integration-testing arguments directly rather than around them; states what evidence would change the writer's mind.

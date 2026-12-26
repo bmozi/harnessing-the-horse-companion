@@ -38,6 +38,17 @@ Student and self-study material moved from Chapter 6 so the book's main reading 
 
 ## Exercises
 
+**Paper exercise — no project required.** The search contract promises twenty users at most per page, sorted by user ID. The next page starts after the last ID returned. Your agent wants to sort by name instead. Would you approve it?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Suppose Zoe has ID 1 and Ana has ID 2. Set the page size to one. Ana comes first by name. Ask for IDs greater than 2 and Zoe disappears. I’d keep the agreed order until we redesign how the next page starts.
+
+</details>
+
+**On your project.** Pick a rule two agents depend on. Give both the same small input and compare the results they expect.
+
 **Exercise 6.1 (Core) — Write integration-grade interface specifications.** *(~2 h)* Feature brief: an order service must expose order history — `GET /api/orders?customerId=...` with pagination, an internal `getOrderHistory` function the endpoint calls, and an `order.history.viewed` audit event. Write all three interface specifications in the formats shown in §6.1, including preconditions, postconditions, invariants, error types, and consumers. Then exchange with a peer: each of you lists every question an implementing session would still have to guess at.
 *Deliverable:* The three interface specifications plus the peer's underspecification findings.
 *Assessment:* Judged against the companion repository's `spec-templates/interface-spec.md` and the sufficiency test in §6.1 — a specification passes when the peer audit finds no gap that would cause two independently generated sides to fail integration.

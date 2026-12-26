@@ -38,6 +38,17 @@ Student and self-study material moved from Chapter 15 so the book's main reading
 
 ## Exercises
 
+**Paper exercise — no project required.** The payment provider confirmed a charge. You saved the payment ID. The provider rejected the subscription before creating it. Once you correct the rejection, where should the next attempt begin?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Start with the subscription. We have the customer, payment profile and payment IDs. Repeating those steps risks a second charge. If the payment reply had disappeared instead, I’d look up the first charge with the provider before deciding whether to try again.
+
+</details>
+
+**On your project.** Find one retry in your system. Ask your agent to show what it checks before repeating a step that costs the customer money.
+
 **Exercise 15.1 (Core) — Defend or attack Decision Point 15.2.** Take a position on the author's choice at Decision Point 15.2 — proceeding toward launch with targeted tests and disclosure rather than pausing to backfill coverage — using only what was knowable at the time; you may not use hindsight the author lacked (launch outcomes, later incident history). Whichever side you take, specify the triage: which surfaces get tests first, and by what risk ranking. *(~2 h)*
 *Deliverable:* A decision memo with your position, your test-priority ranking of the platform's surfaces (payment flows, booking wizard, API routes, admin pages), and the launch-blocking threshold you would set.
 *Assessment:* Rubric: ex-ante reasoning only; explicitly weighs Standard 6's coverage requirement against the deadline economics; the triage ranks by blast radius rather than by ease of testing.

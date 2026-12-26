@@ -41,6 +41,17 @@ Student and self-study material moved from Chapter 11 so the book's main reading
 
 ## Exercises
 
+**Paper exercise — no project required.** One vendor sends a customer ID as `fieldstone_customer_id`. Older records use `fieldstoneos_customer_id`. Should the billing team have to check both spellings?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d translate both names to one customer ID where the vendor data enters our system. Before trusting that translation, I’d check the vendor’s current definition and a sample of each format. If a record contains two different IDs, I’d flag it before billing anyone.
+
+</details>
+
+**On your project.** Find one odd field in a vendor response. Ask your agent to show where that spelling first appears in your business logic.
+
 **Team workshop.** Have two engineers trace one vendor integration from a sample response to the business decision. List the field names, units, types and errors that need translation. Exchange examples and test the mapping with an unfamiliar value. Agree on what should stop processing.
 
 **Exercise 11.1 (Core) — Design an Anti-Corruption Layer for a messy vendor API.** A payments vendor's API has these documented behaviors: a misspelled field `recepient_id` that cannot be renamed; two names for the same merchant identifier (`mrch_ref` in older endpoints, `merchant_uid` in newer ones); HTTP 200 responses carrying `{"ok": false, "err": "..."}` on failure; and amounts returned as strings in major units on reads but required as integers in minor units on writes. Design the boundary that keeps all four quirks out of your domain. *(~2 h)*

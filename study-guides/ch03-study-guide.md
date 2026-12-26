@@ -39,6 +39,17 @@ Student and self-study material moved from Chapter 3 so the book's main reading 
 
 ## Exercises
 
+**Paper exercise — no project required.** One team spends eight hours per feature. Another starts at five hours and reaches thirteen by month three. Can you tell when the first team earned back its extra effort?
+
+<details>
+<summary>Check your reasoning</summary>
+
+At first the team spends three extra hours per feature. By month three it saves five on each one. How many features did each team finish in between, and what did they cost? We need those totals to know when the savings caught up.
+
+</details>
+
+**On your project.** Take one AI-assisted change. Add your review and correction time to the first attempt. Which part took longest?
+
 **Exercise 3.1 (Core) — Compute the economics for a team of N.** *(~2 h)* Parameterize the chapter's model: a team of N engineers (choose N = 5, 10, or your own team's size), each generating R LOC per day with agentic tools (choose R from the Section 1.2 table), reviewed at ~300 LOC/hour, with discipline overhead of 15–25% of cycle time. Compute (a) the daily review burden in reviewer-days, (b) the Section 3.5 per-feature costs with your own inputs replacing the author's, and (c) the week at which the disciplined path breaks even. Break-even here means the *cumulative*-cost crossover — the week the disciplined path's total hours to date fall below the undisciplined path's, not the per-feature comparison, which crosses only at month three. Section 3.5 gives snapshots at month one and month three only, so you must assume the shape of the rework ramp between them; linear interpolation is acceptable, but state and label whatever you assume. Different labeled assumptions legitimately yield different break-even weeks. Vary the month-three rework estimate ±50% and report how the break-even moves.
 *Deliverable:* A worksheet (spreadsheet or table) plus a half-page memo stating the break-even conclusion and its sensitivity.
 *Assessment:* Arithmetic correct; every input labeled as measured, author's model, or your estimate; the rework-ramp assumption stated and labeled — any labeled assumption with a consistent crossover computation earns credit, since the labeling is what is graded; the sensitivity analysis is present and changes the memo's confidence accordingly. No AI tool required.

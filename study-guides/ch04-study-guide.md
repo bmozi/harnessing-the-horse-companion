@@ -42,6 +42,17 @@ Student and self-study material moved from Chapter 4 so the book's main reading 
 
 ## Exercises
 
+**Paper exercise — no project required.** Your project instructions say domain code must never import an adapter. A change does exactly that. It compiles and all the tests pass. Would you let it merge?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d send it back. We told the agent about the rule, but nothing checked the imports. I’d have the agent add a check and show me this very change failing it. Then I’d make sure the team has to pass that check to merge.
+
+</details>
+
+**On your project.** Pick one rule in your repository. Find the check that would stop a change that broke it.
+
 **Team workshop.** With your team, look for the instructions, diagrams and checks that guide work in one repository. Trace a recent change through review and the build. Find one rule people thought the build enforced. Show what actually happened and agree on who will close any gap.
 
 **Exercise 4.1 (Core) — Construct a minimum viable context file from an over-documented handoff.** *(~1 h)* You inherit a TypeScript/Node REST service using Hexagonal Architecture: domain logic in `src/domain/`, adapters in `src/adapters/`, handlers in `src/handlers/`; PostgreSQL via the repository pattern; a team ban on raw SQL outside adapters after an injection incident; tests colocated as `*.test.ts`; deployment config in `deploy/`. The departing team's fourteen-page handoff document also contains: a full ESLint configuration that CI already enforces; a style essay on preferring `const` over `let`; a planned-but-unbuilt migration to microservices "targeted for next year"; a warning that `src/adapters/search/` wraps a vendor SDK whose client silently truncates queries over 1,024 characters; and a README claim that tests live in `test/`, contradicted by the repository, where they are colocated. Write the project's root context file using the four-section template in §4.1, deciding item by item what earns its place.

@@ -40,6 +40,17 @@ Student and self-study material moved from Chapter 1 so the book's main reading 
 
 ## Exercises
 
+**Paper exercise — no project required.** Your team’s AI agents produced 800 lines this week and 400 last week. Your manager asks, “Can I tell the team we doubled productivity?” What would you say?
+
+<details>
+<summary>Check your reasoning</summary>
+
+“We doubled the number of lines we generated. I don’t know yet how much more work we finished.” If we spent Friday fixing Thursday’s code, I’d count Friday too. Compare similar changes through review, rework and delivery. Check what broke afterward.
+
+</details>
+
+**On your project.** Pick one recent change. Beside the time the agent took, write how long it took you to decide you could ship it.
+
 **Exercise 1.1 (Core) — Close the review arithmetic, or show that it cannot close.** *(~45 min)* This exercise uses the review-capacity model from Chapter 3, Section 3.1 (the ~300 LOC/hour ceiling from the SmartBear/Cisco study); the two chapters are assigned together in weeks 1–2 of the course plan, and the Section 1.2 table plus that ceiling are the only numbers you need. Compute the daily review burden for: (a) a solo engineer generating four hours per day at the low agentic bound (2,000 LOC/hour); (b) a team of six with two designated reviewers at the mid agentic bound; (c) the same team after METR's seven-month capability doubling has run twice. For each scenario, state whether conventional line-by-line review can keep pace and what must change if it cannot.
 *Deliverable:* A one-page review-load analysis with all arithmetic shown.
 *Assessment:* Calculations consistent with the Section 1.2 table and the SmartBear/Cisco review-rate ceiling; conclusions follow from the computed numbers, not from the book's rhetoric. No AI tool required.

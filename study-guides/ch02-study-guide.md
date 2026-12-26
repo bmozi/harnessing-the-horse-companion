@@ -42,6 +42,17 @@ Student and self-study material moved from Chapter 2 so the book's main reading 
 
 ## Exercises
 
+**Paper exercise — no project required.** Your agent needs to fix search. It has today’s search rules, an old contract that contradicts them and a long email thread. One email contains a verified rule against logging personal data. What goes into the next session?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d give it today’s contract and the rule about personal data, along with where that rule applies. I’d leave out the old contract and the rest of the conversation. Throw away the whole thread and you lose the one instruction that could keep a customer’s name out of a log.
+
+</details>
+
+**On your project.** Read the instructions for your next change. Point to the line that tells the agent what it must protect.
+
 **Exercise 2.1 (Core) — Re-audit the landscape sidebar and rule on the tier taxonomy.** *(~2 h)* The "Landscape as of August 2026" sidebar in Section 2.2 quarantines the perishable facts, and its going stale is the lesson. Research current figures, as of your course date, for at least six of the sidebar's bullet items; where your sources disagree — vendor press release against independent reporting, for instance — you must pick one number and defend the pick. Then rule on Section 2.2's architectural-tier taxonomy itself: for each tier, issue a verdict — still standing, boundary redrawn, or retired — supported by at least one product that moved, died, or emerged since the sidebar's date.
 *Deliverable:* A revised sidebar in the same format, retitled for the current quarter, with a source-conflict note for every adjudicated figure, plus a ~400-word taxonomy ruling.
 *Assessment:* Every figure carries a source and a date; at least one source conflict is adjudicated with stated reasoning rather than averaged away; every tier verdict cites product evidence. A ruling that keeps all tiers without evidence fails, and so does one that redraws them without it. Web research only; no agentic tool required.

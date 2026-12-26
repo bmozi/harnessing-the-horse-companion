@@ -42,6 +42,17 @@ Student and self-study material moved from Chapter 7 so the book's main reading 
 
 ## Exercises
 
+**Paper exercise — no project required.** Two copies of the same payment event arrive together. Both check the ledger, find no entry, post the payment and mark the event processed. Where would you stop the second payment?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d have the database accept the event ID only once and record it in the same transaction as the ledger entry. If the entry fails, the claim on the ID rolls back too. A check before the write leaves time for both copies to slip through.
+
+</details>
+
+**On your project.** Ask your agent for a test that delivers both copies together. Check that the ledger shows exactly one payment for the right amount.
+
 **Exercise 7.1 (Core) — Write a structured generation prompt, peer-audited.** *(~2 h)* Task brief: add rate-limiting middleware to an existing Express API — 100 requests per minute per API key, sliding window, HTTP 429 with a `Retry-After` header on breach, counters stored via the project's existing Redis client. Known constraints: the authentication middleware must not be modified, and no new dependencies are permitted. Write the complete structured prompt using the §7.1 template. Then swap with a peer, who audits your prompt while you audit theirs.
 *Deliverable:* The structured prompt plus your peer's written audit findings.
 *Assessment:* The peer audit applies the Standard 1 checklist — the §7.1 Areas of Critique and the companion repository's `prompts/structured-prompt.md` — verifying that all five constraint categories are present, every MUST-NOT item is specific enough to be checkable in a diff, and every constraint traces to a review criterion. A constraint with no matching review criterion is a defect.

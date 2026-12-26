@@ -39,6 +39,17 @@ Student and self-study material moved from Chapter 9 so the book's main reading 
 
 ## Exercises
 
+**Paper exercise — no project required.** Payment code can use the public user interface. Three recent changes reached straight into the user module’s private files. What would you have your agent prevent?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d ask it to catch imports of private files and show me two examples. The private import must fail. A payment change using the approved interface must pass. A rule that blocks every import would look good on the first example.
+
+</details>
+
+**On your project.** Find one boundary in your design. Give the agent an allowed example and a forbidden one to test.
+
 **Exercise 9.1 (Core) — Decide the event-publishing architecture and write the ADR.** *(~2 h)* Decision brief: after losing order events during a deploy, your team must choose how the order service publishes events. Options on the table: publish directly to the message broker inside the request handler; a transactional outbox table drained by a relay; or change data capture on the orders table. Constraints: the team already operates PostgreSQL and the broker but has never run a CDC stack; one downstream consumer — fraud screening — needs events within two seconds of commit; the ops rotation is two people; and a platform team has offered to run Debezium "sometime next quarter." Choose, and write the complete ADR in MADR format, including machine-parseable frontmatter and the Agent Implications section. Under these constraints both the outbox and CDC are defensible, and the direct-publish option is what caused the incident; your Considered Options section must carry the real weight of that comparison.
 *Deliverable:* The complete ADR.
 *Assessment:* Judged against the companion repository's `spec-templates/adr-template.md` and §9.3: frontmatter parseable (status, date, applies_to); the fraud-screening latency requirement addressed explicitly by the chosen option (relay polling budget or CDC lag budget) rather than absorbed silently; the Consequences section states the chosen option's real costs; and an Agent Implications section that is specific (names the module agents must use), actionable (import path), and testable (the check that verifies compliance). Either defensible choice earns full credit; Considered Options written as strawmen, or an Agent Implications section that restates rationale without constraints, fails.

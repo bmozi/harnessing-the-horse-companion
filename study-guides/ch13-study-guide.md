@@ -40,6 +40,17 @@ Student and self-study material moved from Chapter 13 so the book's main reading
 
 ## Exercises
 
+**Paper exercise — no project required.** An assistant previews an appointment. Before the caller confirms, they lose permission to book for that customer. Should the tool honor the preview?
+
+<details>
+<summary>Check your reasoning</summary>
+
+No. A preview tells us what the tool planned to do. Check permission again when the tool is about to create the appointment. I’d want to see the refusal and verify that the calendar stayed empty.
+
+</details>
+
+**On your project.** Pick one action your agent can take. Find where the system checks permission at the moment it acts.
+
 **Exercise 13.1 (Core) — Design an MCP tool set for a described domain.** A veterinary clinic chain operates four business capabilities: appointment scheduling, patient records (pets and owners), prescription management, and billing. Regulatory constraints: prescriptions may only be created by tools invoked under a veterinarian-authorized scope; billing adjustments over a threshold require human approval. Design the agent-facing infrastructure. *(~2 h)*
 *Deliverable:* A partition map (which servers exist and why the split follows capability, not vendor) plus a tool catalog for one server: per tool, its domain-oriented name, description, input schema sketch, required scope, and dry-run behavior.
 *Assessment:* Judged against the Section 13.1–13.2 patterns and the companion repository's `examples/mcp-tool-definition.ts`: every write tool dry-run-default, every tool scope-checked, no CRUD-named or orchestration-endpoint tools, and the prescription constraint enforced structurally rather than by description text.

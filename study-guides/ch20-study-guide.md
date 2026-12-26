@@ -39,6 +39,17 @@ Student and self-study material moved from Chapter 20 so the book's main reading
 
 ## Exercises
 
+**Paper exercise — no project required.** You expect each new project rule to save the next engineer some work. For three months, similar changes take the same review time and the same mistakes keep coming back. Would you keep adding rules?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d pick one recurring mistake and watch the next agent tackle it. Did it see the rule? Did it understand it? Did anything catch the mistake? If the work and the model stayed comparable, those flat results give me a reason to question whether the savings keep growing.
+
+</details>
+
+**On your project.** Finish this sentence about one practice you rely on. “I’d change my mind if I saw ___.” Write down where you’ll look.
+
 **Exercise 20.1 (Challenge) — Design the falsification study.** The book's central falsifiable hypothesis: engineering discipline is the variable that separates the METR slowdown from the acceleration this book documents. Design a study that could falsify it. Specify the population and recruitment, the task design, the treatment and control conditions (what "disciplined" and "undisciplined" AI-assisted development mean operationally), the measures (drawing on Chapter 18's definitions), the randomization and controls, the threats to validity — selection effects, learning-curve confounds, expectancy effects, measurement validity — with mitigations, and, decisively, the result pattern that would falsify the book's claim. *(~4 h+)*
 
 *Deliverable:* A study design document of five to eight pages.

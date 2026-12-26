@@ -39,6 +39,17 @@ Student and self-study material moved from Chapter 12 so the book's main reading
 
 ## Exercises
 
+**Paper exercise — no project required.** You’re renaming `user_email` to `email_address`. Both versions of the app are running. The new one reads the new column. Can you drop the old column tonight?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d keep it. The old app may still write there. Change an address through the old app and read it through the new one, then try the reverse. Keep both columns in sync until the old readers and writers are gone and the records agree.
+
+</details>
+
+**On your project.** Find the oldest version you might have to restore. Which field would it try to read?
+
 **Team workshop.** Rehearse one migration in a disposable environment. Have one teammate propose moving ahead and another demonstrate how to recover. Record the conditions for starting, stopping and recovering, the evidence for each and who makes the call.
 
 **Exercise 12.1 (Core) — Plan a strangler-fig migration and defend the sequencing.** A monolithic order-management system serves five consumers: the customer storefront, a warehouse picking app, a nightly finance export to the ERP, transactional email, and a reporting dashboard. All five read one shared database; the storefront and warehouse app also write to it. The payment provider's current API sunsets in nine months — a hard external deadline affecting only the storefront's checkout path. Plan the migration to a service-based target. *(~4 h+)*

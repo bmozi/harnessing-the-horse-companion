@@ -40,6 +40,17 @@ Student and self-study material moved from Chapter 18 so the book's main reading
 
 ## Exercises
 
+**Paper exercise — no project required.** One team deploys 20 times a week and 5% of deployments fail. Another deploys 50 times and 20% fail. Which team delivered more value?
+
+<details>
+<summary>Check your reasoning</summary>
+
+That works out to about one failed deployment a week for the first team and ten for the second. I still don’t know what customers gained or how much trouble those failures caused. One long outage could hurt more people than ten quick recoveries.
+
+</details>
+
+**On your project.** Choose one delivery number you report. Put a customer outcome beside it and see whether they moved together.
+
 **Exercise 18.1 (Core) — Instrument a described team.** A twelve-engineer team is two quarters into agentic adoption. Today it tracks two numbers — PR count and lines changed — both trending up while stakeholders report no faster delivery. Design the team's measurement program: select the metric groups from Section 18.5, define exactly how regeneration rate will be measured (what event begins a generation cycle, what ends one, what the denominator is, and which systems supply the data), and specify the weekly dashboard layout with agent/human splits and trend windows. *(~2 h)*
 
 *Deliverable:* A measurement plan plus a dashboard specification.

@@ -40,6 +40,17 @@ Student and self-study material moved from Chapter 16 so the book's main reading
 
 ## Exercises
 
+**Paper exercise — no project required.** The auditor writes “Approved,” but the field your automation reads says “Block.” The developer agent finds nothing to fix. What should happen next?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d stop the handoff and show the reviewer both parts of the verdict. Which defect would you ask the agent to fix? Nobody has named one. Check that the verdict and findings agree before sending work back for repair.
+
+</details>
+
+**On your project.** Take a recent review. Hide the explanation and read only the status. Would you make the same decision?
+
 **Team workshop.** Run one small change from a written work order through agent generation, automated checks and peer review in a practice branch. Have a teammate decide whether to merge into the practice branch. Start a fresh session and see whether it can find the lesson you recorded.
 
 **Exercise 16.1 (Core) — Defend or attack Decision Point 16.1.** Take a position on the author's choice at Decision Point 16.1 — collapsing to a single agent rather than hardening the handoff contracts — using only what was knowable at the time; you may not use hindsight the author lacked (the dogfood results, the later landscape evidence). If you defend, address the strongest multi-agent counterargument in Section 13.7; if you attack, specify the handoff-contract design you would have tried first. *(~2 h)*

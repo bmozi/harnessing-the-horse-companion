@@ -40,6 +40,17 @@ Student and self-study material moved from Chapter 5 so the book's main reading 
 
 ## Exercises
 
+**Paper exercise — no project required.** One line changes how a shared helper formats a value. Three services use it. You can undo the edit in seconds. Which review track would you choose?
+
+<details>
+<summary>Check your reasoning</summary>
+
+I’d use Full Track. One line can change what three services show their customers. I’d ask the agent for a before-and-after example from each service. An easy undo tells me how fast I can put the code back. It tells me very little about who saw the wrong value.
+
+</details>
+
+**On your project.** Ask your agent to list the callers of one shared function. Trace one of them yourself and check the list.
+
 **Exercise 5.1 (Core) — Write a complete SPEC.md that passes the pre-generation gate.** *(~2 h)* Feature brief: an existing REST API needs a password-reset flow. `POST /api/auth/reset-request` accepts an email address and always returns HTTP 202 (whether or not the account exists); it emails a single-use token valid for 30 minutes. `POST /api/auth/reset` accepts the token and a new password, enforces the existing password policy, invalidates all active sessions on success, and rejects reused or expired tokens. Known constraints: the existing authentication middleware must not be modified, tokens must never appear in logs, and no new dependencies are permitted. Write the full six-section SPEC.md.
 *Deliverable:* A complete SPEC.md.
 *Assessment:* Run the companion repository's `checklists/pre-generation-verification.md` against it, with `spec-templates/spec-md.md` as the structural reference. Gate-pass requires: every acceptance criterion translates directly into a test assertion; the MUST-NOT list addresses all six categories (not only the three constraints given in the brief); the out-of-scope section fences at least two plausible overreaches.

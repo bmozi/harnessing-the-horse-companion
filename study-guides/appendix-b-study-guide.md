@@ -6,6 +6,23 @@ Student and self-study exercises moved from the design-study appendix so the boo
 
 ## Exercises
 
+**Try it on paper.** Attack one phase gate in the migration plan by constructing a failure that would pass it as written, then tighten the gate so that the same failure becomes visible.
+
+<details>
+<summary>Check your reasoning</summary>
+
+Suppose the Phase 1 comparison maps both
+`suspended` and `active` customers to `active`. Equal normalized records can
+hide a business-critical distinction even while the comparison job passes.
+Tighten the gate with independently reviewed conversion fixtures that preserve
+those distinctions and reject unmapped values. **Change one fact:** the mapping
+is correct, but one snapshot is older. Compare at a common watermark and account
+for permitted lag before calling the difference a defect. These are paper
+counterexamples to test the gate's reasoning, not evidence that this unbuilt
+migration works.
+
+</details>
+
 **Exercise B.1 (Core) — Defend or attack Decision Point B.1.** Take a position on the author's choice at Decision Point B.1 — committing to full platform replacement rather than a read-only data layer on the vendor — using only what was knowable at design time; you may not use hindsight the author lacked, and you may not assume the $3M–$8M model is accurate, since the appendix itself brackets it as unmeasured intent. Note that Phase 1 of the plan builds something very close to the read-only alternative; address whether that weakens or strengthens the commitment to replacement. *(~2 h)*
 *Deliverable:* A position memo naming the three facts you would demand before authorizing the program, and the earliest phase gate at which you would expect the replacement decision to be revisited.
 *Assessment:* Rubric: ex-ante reasoning only; treats the business case as a model to interrogate rather than a fact; engages the Phase-1-as-off-ramp observation directly.
