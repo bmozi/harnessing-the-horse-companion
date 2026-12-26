@@ -40,6 +40,8 @@ Student and self-study material moved from Chapter 16 so the book's main reading
 
 ## Exercises
 
+**Team workshop.** Run one small change from a written work order through agent generation, automated checks and peer review in a practice branch. Have a teammate decide whether to merge into the practice branch. Start a fresh session and see whether it can find the lesson you recorded.
+
 **Exercise 16.1 (Core) — Defend or attack Decision Point 16.1.** Take a position on the author's choice at Decision Point 16.1 — collapsing to a single agent rather than hardening the handoff contracts — using only what was knowable at the time; you may not use hindsight the author lacked (the dogfood results, the later landscape evidence). If you defend, address the strongest multi-agent counterargument in Section 13.7; if you attack, specify the handoff-contract design you would have tried first. *(~2 h)*
 *Deliverable:* A position memo including the measurement you would have run to falsify your own position within four weeks.
 *Assessment:* Rubric: ex-ante information only; engages the compaction-loss mechanism specifically rather than arguing architecture in the abstract; the falsification measurement is observable and time-bounded.

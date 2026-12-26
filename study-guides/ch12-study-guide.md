@@ -39,6 +39,8 @@ Student and self-study material moved from Chapter 12 so the book's main reading
 
 ## Exercises
 
+**Team workshop.** Rehearse one migration in a disposable environment. Have one teammate propose moving ahead and another demonstrate how to recover. Record the conditions for starting, stopping and recovering, the evidence for each and who makes the call.
+
 **Exercise 12.1 (Core) — Plan a strangler-fig migration and defend the sequencing.** A monolithic order-management system serves five consumers: the customer storefront, a warehouse picking app, a nightly finance export to the ERP, transactional email, and a reporting dashboard. All five read one shared database; the storefront and warehouse app also write to it. The payment provider's current API sunsets in nine months — a hard external deadline affecting only the storefront's checkout path. Plan the migration to a service-based target. *(~4 h+)*
 *Deliverable:* A migration plan artifact containing the phase sequence, per-phase acceptance criteria and rollback procedure, a credential plan (created and decommissioned per phase), plus a one-page defense of your sequencing in terms of learning value and blast radius — including why you did or did not put the deadline-critical path first.
 *Assessment:* Judged against the migration phase gate checklist (Section 12.2; companion repository `examples/migration-phase-gate.md`) and Standard 3 (Blast Radius Analysis). Pass requires an explicit rollback path for every phase and a sequencing rationale that references what each phase teaches the next.

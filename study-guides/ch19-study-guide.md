@@ -40,6 +40,8 @@ Student and self-study material moved from Chapter 19 so the book's main reading
 
 ## Exercises
 
+**Team workshop.** For two sprints, try a short specification, current project instructions and blocking checks in one repository. Before you start, count how many comparable changes came back because the team disagreed about the requirement. Track the same count and total changes each sprint. Read the review comments together before deciding what to keep. With only a few changes, describe the cases individually.
+
 **Exercise 19.1 (Core) — Write a crawl-stage adoption plan.** An organization of forty engineers in three product teams asks you to plan its agentic adoption. Constraints: a support rotation consumes 30% of one team's capacity; a second team is mid-migration and cannot absorb new process this quarter; executive priorities have historically been re-set quarterly; and the CTO wants visible progress in thirty days. Write the crawl-stage plan: the first thirty days (per Section 19.5), which practices land on which team and when, how the plan respects each stated absorption constraint, and the exit-criteria evidence you will collect before proposing walk. *(~2 h)*
 
 *Deliverable:* An adoption plan of at most four pages.

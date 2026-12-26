@@ -41,6 +41,8 @@ Student and self-study material moved from Chapter 11 so the book's main reading
 
 ## Exercises
 
+**Team workshop.** Have two engineers trace one vendor integration from a sample response to the business decision. List the field names, units, types and errors that need translation. Exchange examples and test the mapping with an unfamiliar value. Agree on what should stop processing.
+
 **Exercise 11.1 (Core) — Design an Anti-Corruption Layer for a messy vendor API.** A payments vendor's API has these documented behaviors: a misspelled field `recepient_id` that cannot be renamed; two names for the same merchant identifier (`mrch_ref` in older endpoints, `merchant_uid` in newer ones); HTTP 200 responses carrying `{"ok": false, "err": "..."}` on failure; and amounts returned as strings in major units on reads but required as integers in minor units on writes. Design the boundary that keeps all four quirks out of your domain. *(~2 h)*
 *Deliverable:* A port interface in domain terms, an adapter skeleton showing where each translation happens, and corruption containment notes mapping each quirk to the exact code location that absorbs it.
 *Assessment:* Judged against the ACL card in `references/pattern-quick-reference.md` §1 and the port/adapter examples in the companion repository (`examples/hexagonal-crm-port.ts`, `examples/hubspot-adapter.ts`); interface quality per Standard 4 (Interface-First Design). Pass requires that no vendor name, spelling, or unit convention appears in the port.
